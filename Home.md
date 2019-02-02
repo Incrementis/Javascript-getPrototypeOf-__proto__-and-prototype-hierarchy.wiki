@@ -28,7 +28,7 @@ console.dir(Alex.__proto__);
 The output of both cases is the _**Object**_ directory which can be analyzed by pressing F12 ([google chrome](https://www.google.com/chrome/)).
 [_**Object**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/prototype) should be the global inheritable class in this and most cases. 
 
-📕  The main difference of _**getPrototypeOf**_ and _**\_\_proto\_\_**_, is that _**\_\_proto\_\_**_ seems not be supported in every Javascript environments. The use of _**\_\_proto\_\_**_ is not be recommended.
+📕  The main difference of _**getPrototypeOf**_ and _**\_\_proto\_\_**_ is that _**\_\_proto\_\_**_ seems not to be supported in every Javascript environments. The use of _**\_\_proto\_\_**_ is not be recommended.
 
 📕 Also it would be not recommended to modify _**\_\_proto\_\_**_ for some reasons:
 
