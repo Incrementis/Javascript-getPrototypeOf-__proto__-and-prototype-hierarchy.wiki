@@ -46,5 +46,8 @@ The visualized hierarchy in the following picture should serve as an example for
 
 ![ERROR: No Image found](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure2.png "Figure2")
 
+* _**MyMainClass**_ = Parent class
+* _**MySubClass**_ = Child class which inherits from parent class
+* _**MySubClassInstance**_ = An instance from the child class
 
 STILL IN WORK!
