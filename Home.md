@@ -44,7 +44,7 @@ To realize a subclass realtionship, [_**prototype**_](https://github.com/Increme
 The visualized hierarchy in the following picture should serve as an example for further explanation. 
 
 
-![ERROR: No Image found!](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure2.png = 200x250 )
+![ERROR: No Image found](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure2.png "Figure2")
 
 
 STILL IN WORK!
