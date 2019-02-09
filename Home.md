@@ -39,5 +39,12 @@ The output of both cases is the _**Object**_ directory which can be analyzed by 
 
 ## Prototype Hierarchy
 
+To realize a subclass realtionship, [_**prototype**_](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki) could be an option.
+
+The visualized hierarchy in the following picture should serve as an example for further explanation. 
+
+
+![ERROR: No Image found!](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure2.png)
+
 
 STILL IN WORK!
