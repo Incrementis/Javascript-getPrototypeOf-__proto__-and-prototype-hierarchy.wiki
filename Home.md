@@ -76,18 +76,18 @@ function MyMainClass()
 {
     this.fromParentClass = "Parent Class";
 }
-
+<br>
 function MySubClass()
 {
     //Connection for inhertiance
     MyMainClass.call(this);
-    
+    <br>
     this.fromChildClass = "Child Class";
 }
-
+<br>
 //Instance
 var MySubClassInstance = new MySubClass();
-
+<br>
 console.log(MySubClassInstance);
                     </pre>  
                 <td>
