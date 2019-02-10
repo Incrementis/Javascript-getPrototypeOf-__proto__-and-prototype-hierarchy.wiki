@@ -91,7 +91,7 @@ var MySubClassInstance = new MySubClass();
 console.log(MySubClassInstance);
                     </pre>  
                 <td>
-<img src="#">
+<img src="https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure3.png">
 <br>
 <img src="#">
                 </td>
