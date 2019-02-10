@@ -50,4 +50,81 @@ The visualized hierarchy in the following picture should serve as an example for
 * _**MySubClass**_ = Child class which inherits from parent class
 * _**MySubClassInstance**_ = An instance from the child class
 
+
+_**Table Structure Explanation:**_
+
+* The first column describes the identification number of an example.
+
+* The second column describes an example code.
+
+* The third column describes with the help of images how the code behaves within the [_**debugger tool`s**_](https://developers.google.com/web/tools/chrome-devtools/?utm_source=dcc&utm_medium=redirect&utm_campaign=2018Q2) console (Press F12 in [chrome](https://www.google.com/chrome/) to open it).
+
+* A row is a version how to pass propertie(s) to instances
+
+STILL IN WORK!
+
+<table>
+         <tr>
+                <th>Nr</th>
+                <th>Code</th>
+                <th>Console</th>
+        </tr>
+        <tr>
+                <td><b>01</b></td>
+                <td><pre lang="javascript">
+function MyMainClass()
+{
+    this.fromParentClass = "Parent Class";
+}
+
+function MySubClass()
+{
+    //Connection for inhertiance
+    MyMainClass.call(this);
+    
+    this.fromChildClass = "Child Class";
+}
+
+//Instance
+var MySubClassInstance = new MySubClass();
+
+console.log(MySubClassInstance);
+                    </pre>  
+                <td>
+<img src="#">
+<br>
+<img src="#">
+                </td>
+        </tr><tr>
+                <td><b>02</b></td>
+                <td><pre lang="javascript">
+function MyMainClass()
+{
+    this.fromParentClass = "Parent Class";
+}
+
+function MySubClass()
+{
+    //Connection for inhertiance
+    MyMainClass.call(this);
+    
+    this.fromChildClass = "Child Class";
+}
+
+//Instance
+var MySubClassInstance = new MySubClass();
+
+console.log(MySubClassInstance);
+                    </pre>  
+                <td>
+<img src="#">
+<br>
+<img src="#">
+                </td>
+        </tr>
+</table>
+
+
+
+
 STILL IN WORK!
