@@ -51,6 +51,10 @@ The visualized hierarchy in the following picture should serve as an example for
 * _**MySubClassInstance**_ = An instance from the child class
 
 
+
+### MyMainClass.call(this)
+
+
 _**Table Structure Explanation:**_
 
 * The first column describes the identification number of an example.
@@ -91,7 +95,6 @@ console.log(MySubClassInstance);
                 <td>
 <img src="https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure3.png">
 <br>
-<img src="#">
                 </td>
         </tr>
 </table>
