@@ -59,8 +59,6 @@ _**Table Structure Explanation:**_
 
 * The third column describes with the help of images how the code behaves within the [_**debugger tool`s**_](https://developers.google.com/web/tools/chrome-devtools/?utm_source=dcc&utm_medium=redirect&utm_campaign=2018Q2) console (Press F12 in [chrome](https://www.google.com/chrome/) to open it).
 
-* A row is a version how to pass propertie(s) to instances
-
 STILL IN WORK!
 
 <table>
@@ -92,32 +90,6 @@ console.log(MySubClassInstance);
                     </pre>  
                 <td>
 <img src="https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure3.png">
-<br>
-<img src="#">
-                </td>
-        </tr><tr>
-                <td><b>02</b></td>
-                <td><pre lang="javascript">
-function MyMainClass()
-{
-    this.fromParentClass = "Parent Class";
-}
-
-function MySubClass()
-{
-    //Connection for inhertiance
-    MyMainClass.call(this);
-    
-    this.fromChildClass = "Child Class";
-}
-
-//Instance
-var MySubClassInstance = new MySubClass();
-
-console.log(MySubClassInstance);
-                    </pre>  
-                <td>
-<img src="#">
 <br>
 <img src="#">
                 </td>
