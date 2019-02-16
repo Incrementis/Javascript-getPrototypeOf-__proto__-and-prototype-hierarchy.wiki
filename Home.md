@@ -127,7 +127,8 @@ function MySubClass()
 
 }
 <br>
-//Connection to prototype defined methods and member-variables of MyMainClass
+//Connection to prototype defined methods 
+//and member-variables of MyMainClass
 MySubClass.prototype = Object.create(MyMainClass.prototype);
 <br>
 <br>
