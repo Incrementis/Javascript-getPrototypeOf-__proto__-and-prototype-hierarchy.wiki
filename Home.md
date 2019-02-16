@@ -52,7 +52,7 @@ The visualized hierarchy in the following picture should serve as an example for
 
 
 
-### Connecting Classes & Prototype Hierarchy
+### Connecting Classes
 
 
 _**Table Structure Explanation:**_
@@ -102,15 +102,17 @@ console.log(MySubClassInstance);
 * _**MyMainClass.call(this)**_ should establish an inheritance connection to _**MyMainClass**_.
 * The successful inheritance from _**MyMainClass**_ should be seen by accessing the properties _**fromChildClass**_ and _**fromParentClass**_ of _**MySubClassInstance**_. 
 
+<br>
+<br>
+<h3>Connecting Prototypes</h3>
 
 <table>
          <tr>
                 <th>Nr</th>
                 <th>Code</th>
-                <th>Console</th>
         </tr>
         <tr>
-                <td><b>01</b></td>
+                <td><b>02</b></td>
                 <td><pre lang="javascript">
 function MyMainClass()
 {
@@ -158,11 +160,15 @@ delete MySubClass.prototype.myMethod
 //Outputs: Main class method
 console.log(MySubClassInstance.myMethod());
                     </pre>  
-                <td>
+
+       
+<tr>
+                <td><b>Console</b></td>
+<td>
 <img src="https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure4.png">
 <br>
                 </td>
-        </tr>
+</tr>
 </table>
 
 **Nr.2**:
