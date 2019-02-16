@@ -175,6 +175,6 @@ console.log(MySubClassInstance.myMethod());
 * The line _**MySubClass.prototype = Object.create(MyMainClass.prototype)**_ should have the purpose to establish a prototype chain
 * Now _**MySubClassInstance**_ should have access to the prototype properties of _**MyMainClass**_ and _**MySubClass**_
 * By implementing and afterwards deleting _**MySubClass.prototype.myMethod**_ the prototype chain should be visible within the console.
-* A should show the prototype attribute _**MyMethod**_ of _**MySubClass**_ and B the prototype attribute of _**MyMainClass **_
+* **A** should show the prototype attribute _**MyMethod**_ of _**MySubClass**_ and **B** the prototype attribute of _**MyMainClass**_
 
 STILL IN WORK!
