@@ -110,54 +110,56 @@ console.log(MySubClassInstance);
                 <th>Console</th>
         </tr>
         <tr>
-                <td><b>02</b></td>
+                <td><b>01</b></td>
                 <td><pre lang="javascript">
 function MyMainClass()
 {
     this.fromParentClass = "Parent Class";
 }
-<br>
+
 function MySubClass()
 {
     //Connection for inhertiance
     MyMainClass.call(this);
-<br>    
+    
     this.fromChildClass = "Child Class";
 }
-<br>
-//Connection to prototype defined methods and member-variables of MyMainClass 
+
+//Connection to prototype defined methods 
+//and member-variables of MyMainClass 
 MySubClass.prototype = Object.create(MyMainClass.prototype); 
-<br>
-<br>
+
+
 //Main class Method
 MyMainClass.prototype.myMethod = function()
 {
     return "Main class method";
 }
-<br>
+
 //Sub class method
 MySubClass.prototype.myMethod = function()
 {
     return "Sub class method";
 }
-<br>
-<br>
+
+
+
 //Instance
 var MySubClassInstance = new MySubClass();
-<br>
+
 console.log(MySubClassInstance);
-<br>
+
 //Outputs: Sub class method
 console.log(MySubClassInstance.myMethod());
-<br>
-<br>
+
+
 delete MySubClass.prototype.myMethod
-<br>
+
 //Outputs: Main class method
 console.log(MySubClassInstance.myMethod());
                     </pre>  
                 <td>
-<img src="hhttps://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure4.png>
+<img src="https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure4.png">
 <br>
                 </td>
         </tr>
