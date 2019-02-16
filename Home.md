@@ -101,6 +101,7 @@ console.log(MySubClassInstance);
 **Nr.1**:
 * _**MyMainClass.call(this)**_ should establish an inheritance connection to _**MyMainClass**_.
 * The successful inheritance from _**MyMainClass**_ should be seen by accessing the properties _**fromChildClass**_ and _**fromParentClass**_ of _**MySubClassInstance**_. 
+* The area **A** should show the inherited attributes by _**MySubClassInstance**_ 
 
 <br>
 <br>
@@ -171,6 +172,9 @@ console.log(MySubClassInstance.myMethod());
 </table>
 
 **Nr.2**:
-
+* The line _**MySubClass.prototype = Object.create(MyMainClass.prototype)**_ should have the purpose to establish a prototype chain
+* Now _**MySubClassInstance**_ should have access to the prototype properties of _**MyMainClass**_ and _**MySubClass**_
+* By implementing and afterwards deleting _**MySubClass.prototype.myMethod**_ the prototype chain should be visible within the console.
+* A should show the prototype attribute _**MyMethod**_ of _**MySubClass**_ and B the prototype attribute of _**MyMainClass **_
 
 STILL IN WORK!
