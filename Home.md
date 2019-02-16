@@ -52,7 +52,7 @@ The visualized hierarchy in the following picture should serve as an example for
 
 
 
-### MyMainClass.call(this)
+### Connection classes
 
 
 _**Table Structure Explanation:**_
