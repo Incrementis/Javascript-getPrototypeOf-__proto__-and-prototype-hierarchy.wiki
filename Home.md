@@ -52,7 +52,7 @@ The visualized hierarchy in the following picture should serve as an example for
 
 
 
-### Connection classes
+### Connecting Classes & Prototype Hierarchy
 
 
 _**Table Structure Explanation:**_
@@ -63,7 +63,6 @@ _**Table Structure Explanation:**_
 
 * The third column describes with the help of images how the code behaves within the [_**debugger tool`s**_](https://developers.google.com/web/tools/chrome-devtools/?utm_source=dcc&utm_medium=redirect&utm_campaign=2018Q2) console (Press F12 in [chrome](https://www.google.com/chrome/) to open it).
 
-STILL IN WORK!
 
 <table>
          <tr>
@@ -99,7 +98,47 @@ console.log(MySubClassInstance);
         </tr>
 </table>
 
+**Nr.1**:
+* _**MyMainClass.call(this)**_ should establish an inheritance connection to _**MyMainClass**_.
+* The successful inheritance from _**MyMainClass**_ should be seen by accessing the properties _**fromChildClass**_ and _**fromParentClass**_ of _**MySubClassInstance**_. 
 
 
+<table>
+         <tr>
+                <th>Nr</th>
+                <th>Code</th>
+                <th>Console</th>
+        </tr>
+        <tr>
+                <td><b>01</b></td>
+                <td><pre lang="javascript">
+function MyMainClass()
+{
+    this.fromParentClass = "Parent Class";
+}
+<br>
+function MySubClass()
+{
+    //Connection for inhertiance
+    MyMainClass.call(this);
+    <br>
+    this.fromChildClass = "Child Class";
+}
+<br>
+//Instance
+var MySubClassInstance = new MySubClass();
+<br>
+console.log(MySubClassInstance);
+                    </pre>  
+                <td>
+<img src="https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure3.png">
+<br>
+                </td>
+        </tr>
+</table>
+
+**Nr.1**:
+* _**MyMainClass.call(this)**_ should establish an inheritance connection to _**MyMainClass**_.
+* The successful inheritance from _**MyMainClass**_ should be seen by accessing the properties _**fromChildClass**_ and _**fromParentClass**_ of _**MySubClassInstance**_. 
 
 STILL IN WORK!
