@@ -118,48 +118,46 @@ function MyMainClass()
 {
     this.fromParentClass = "Parent Class";
 }
-
+<br>
 function MySubClass()
 {
     //Connection for inhertiance
     MyMainClass.call(this);
-    
     this.fromChildClass = "Child Class";
+
 }
-
-//Connection to prototype defined methods 
-//and member-variables of MyMainClass 
-MySubClass.prototype = Object.create(MyMainClass.prototype); 
-
-
+<br>
+//Connection to prototype defined methods and member-variables of MyMainClass
+MySubClass.prototype = Object.create(MyMainClass.prototype);
+<br>
+<br>
 //Main class Method
 MyMainClass.prototype.myMethod = function()
 {
     return "Main class method";
 }
-
+<br>
 //Sub class method
 MySubClass.prototype.myMethod = function()
 {
     return "Sub class method";
 }
-
-
-
+<br>
+<br>
 //Instance
 var MySubClassInstance = new MySubClass();
-
+<br>
 console.log(MySubClassInstance);
-
+<br>
 //Outputs: Sub class method
 console.log(MySubClassInstance.myMethod());
-
-
+<br>
+<br>
 delete MySubClass.prototype.myMethod
-
+<br>
 //Outputs: Main class method
 console.log(MySubClassInstance.myMethod());
-                    </pre>  
+                   </pre>  
 
        
 <tr>
