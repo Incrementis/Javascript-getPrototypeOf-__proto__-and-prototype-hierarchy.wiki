@@ -184,4 +184,16 @@ TODO: MySubClass.prototype.constructor = MySubClass;
 
 ## Content
 
+The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
+
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure1.gif)
+
+
+TODO: Explanation
+
+To use the project just download the files and execute "**index.html**". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
+
+The "**PaintNet**" folder contains .pdn files which can be opened and altered with PaintNET for simple picture editing.
+
+
 STILL IN WORK!
