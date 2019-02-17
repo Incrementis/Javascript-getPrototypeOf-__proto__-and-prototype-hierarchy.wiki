@@ -30,7 +30,7 @@ The output of both cases is the _**Object**_ directory which can be analyzed by 
 
 📕  The main difference of _**getPrototypeOf**_ and _**\_\_proto\_\_**_ is that _**\_\_proto\_\_**_ seems not to be supported in every Javascript environments. Because of this, the use of _**\_\_proto\_\_**_ is not recommended.
 
-📕 Also it would be not recommended to modify _**\_\_proto\_\_**_ for some reasons:
+📕 Also it would be not recommended to modify _**\_\_proto\_\_**_ for the following reasons:
 
 1. It seems it is not always portable
 2. Performance issues - changing it could change the systems inheritance structure itself
