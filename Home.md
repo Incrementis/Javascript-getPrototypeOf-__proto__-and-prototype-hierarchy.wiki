@@ -104,7 +104,6 @@ console.log(MySubClassInstance);
 * The area **A** should show the inherited attributes by _**MySubClassInstance**_ 
 
 <br>
-<br>
 <h3>Connecting Prototypes</h3>
 
 <table>
@@ -180,7 +179,9 @@ console.log(MySubClassInstance.myMethod());
 * By implementing and afterwards deleting _**MySubClass.prototype.myMethod**_ the prototype chain should be visible within the console. By calling the method _**myMethod**_, the system will first look up within the context of the instance then within _**MySubClass.prototype**_ and finally within _**MyMainClass.prototype**_. 
 * **A** should show the prototype attribute _**MyMethod**_ of _**MySubClass**_ and **B** the prototype attribute of _**MyMainClass**_
 
+TODO: MySubClass.prototype.constructor = MySubClass;
 
 
+## Content
 
 STILL IN WORK!
