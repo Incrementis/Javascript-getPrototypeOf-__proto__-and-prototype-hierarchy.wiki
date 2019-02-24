@@ -194,11 +194,11 @@ The user interaction part could look like the content as seen below by starting 
 * The green area should contain various information about the clicked class instance.
 * By pressing the 🅱️utton _<---BUFFER--->_ the information within the green area should be buffered within the brown area.
 * By pressing the 🅱️utton _<---COPY--->_ the instance will be copied and all the information should be stored within the brown area.
-* Detailed information about the instances, e.g. for comparing, could also be found within the debuggers console (CTRL + F12)
+* Detailed information about the instances, e.g. for comparing, could also be found within the debuggers console (by pressing F12)
 
 To use the project just download the files and execute "**index.html**". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
 
-The "**PaintNet**" folder contains .pdn files which can be opened and altered with PaintNET for simple picture editing.
+The "**PaintNet**" folder contains **.pdn** files which can be opened and altered with [PaintNET](https://paint-net.en.softonic.com/) for simple picture editing.
 
 
 STILL IN WORK!
