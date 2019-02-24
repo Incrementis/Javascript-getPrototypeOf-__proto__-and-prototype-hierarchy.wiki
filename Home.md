@@ -180,8 +180,7 @@ console.log(MySubClassInstance.myMethod());
 * Now _**MySubClassInstance**_ should have access to the prototype properties of _**MyMainClass**_ and _**MySubClass**_
 * By implementing and afterwards deleting _**MySubClass.prototype.myMethod**_ the prototype chain should be visible within the console. By calling the method _**myMethod**_, the system will first look up within the context of the instance then within _**MySubClass.prototype**_ and finally within _**MyMainClass.prototype**_. 
 * **A** should show the prototype attribute _**MyMethod**_ of _**MySubClass**_ and **B** the prototype attribute of _**MyMainClass**_
-
-TODO: MySubClass.prototype.constructor = MySubClass;
+* The line _**MySubClass.prototype.constructor = MySubClass;**_ adds a constructor of _**MySubClass**_ to _**MySubClass**_ prototype. This should not always be needed, unless e.g. a copy instance is done. An example from a such copy method could be found within the file **vs.js** (_**God.prototype.createsClone = function()**_).  
 
 
 ## Content
@@ -201,6 +200,3 @@ The user interaction part could look like the content as seen below by starting 
 To use the project just download the files and execute "**index.html**". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
 
 The "**PaintNet**" folder contains **.pdn** files which can be opened and altered with [PaintNET](https://paint-net.en.softonic.com/) for simple picture editing.
-
-
-STILL IN WORK!
