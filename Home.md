@@ -131,7 +131,6 @@ function MySubClass()
 //and member-variables of MyMainClass
 MySubClass.prototype = Object.create(MyMainClass.prototype);
 <br>
-<br>
 
 //This line is not always needed
 MySubClass.prototype.constructor = MySubClass;
