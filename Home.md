@@ -189,7 +189,12 @@ The user interaction part could look like the content as seen below by starting 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure1.gif)
 
 
-TODO: Explanation
+* In _Diagram_ the classes _God_, _Angel_, _Devil_, _GoodHuman_ and _BadHuman_ can should be clickable
+* After clicking these classes their color should change and also by that the colors of related ties and classes should change.
+* The green area should contain various information about the clicked class instance.
+* By pressing the 🅱️utton _<---BUFFER--->_ the information within the green area should be buffered within the brown area.
+* By pressing the 🅱️utton _<---COPY--->_ the instance will be copied and all the information should be stored within the brown area.
+* Detailed information about the instances, e.g. for comparing, could also be found within the debuggers console (CTRL + F12)
 
 To use the project just download the files and execute "**index.html**". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
 
