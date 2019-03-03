@@ -100,8 +100,8 @@ console.log(MySubClassInstance);
 
 **Nr.1**:
 * _**MyMainClass.call(this)**_ should establish an inheritance connection to _**MyMainClass**_.
-* The successful inheritance from _**MyMainClass**_ should be seen by accessing the properties _**fromChildClass**_ and _**fromParentClass**_ of _**MySubClassInstance**_ (Check out the column _Console_). 
-* The area **A** should show the inherited attributes by _**MySubClassInstance**_ 
+* The successful inheritance from _**MyMainClass**_ should be seen by accessing the properties _**fromChildClass**_ and _**fromParentClass**_ of _**MySubClassInstance**_ (see the column _Console_). 
+* The area **A** within the column _Console_ should show the inherited attributes by _**MySubClassInstance**_ 
 
 <br>
 <h3>Connecting Prototypes</h3>
