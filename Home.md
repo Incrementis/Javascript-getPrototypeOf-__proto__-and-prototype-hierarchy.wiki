@@ -61,7 +61,7 @@ _**Table Structure Explanation:**_
 
 * The second column describes an example code.
 
-* The third column describes with the help of images how the code behaves within the [_**debugger tool`s**_](https://developers.google.com/web/tools/chrome-devtools/?utm_source=dcc&utm_medium=redirect&utm_campaign=2018Q2) console (Press F12 in [chrome](https://www.google.com/chrome/) to open it).
+* The third column describes with the help of images how the code behaves within the [_**debugger tools**_](https://developers.google.com/web/tools/chrome-devtools/?utm_source=dcc&utm_medium=redirect&utm_campaign=2018Q2) console (Press F12 in [chrome](https://www.google.com/chrome/) to open it).
 
 
 <table>
